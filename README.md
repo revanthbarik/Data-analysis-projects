@@ -40,7 +40,7 @@ Calculating Recency, Frequency, and Monetary values for each customer.
 
 Creating RFM Segment scores based on purchasing behavior.
 
-Engineering a Churn feature based on [<- Explain your logic here, e.g., "customers with Recency > X days"].
+Engineering a Churn feature based on [e.g., "customers with Recency > X days"].
 
 I then exported the final, clean dataset (/data/Customer_Behavior_Analysis.csv) to use in Tableau.
 
@@ -60,13 +60,12 @@ Insight 2 (Heatmap): The Recency vs Frequency heatmap confirms this, showing the
 
 This dashboard identifies which customers we are losing and where the churn is coming from.
 
-(placeholder for Dashboard 2 screenshot)
 
 Key Insights from my analysis:
 
-Insight 1 (KPI): The overall churn rate is [Your % from Sheet 4].
+Insight 1 (KPI): The overall churn rate is [% from Sheet 4].
 
-Insight 2 (Bar Chart): The "Churn by Segment" chart identifies [Your highest churn segment, e.g., '144'] as the segment contributing the most to customer loss.
+Insight 2 (Bar Chart): The "Churn by Segment" chart identifies [highest churn segment, e.g., '144'] as the segment contributing the most to customer loss.
 
 Insight 3 (Heatmap): The churn heatmap clearly shows that churn is highest among customers with high recency (haven't bought in a long time) and low frequency. My analysis proves the business is failing to convert one-time buyers into loyal, repeat customers.
 
@@ -74,7 +73,7 @@ Insight 3 (Heatmap): The churn heatmap clearly shows that churn is highest among
 
 Based on my analysis, I recommend two key actions:
 
-Target "At-Risk" Segments: Launch a targeted "win-back" email campaign for the highest-churning segments identified in Dashboard 2 (e.g., [Your highest churn segment]).
+Target "At-Risk" Segments: Launch a targeted "win-back" email campaign for the highest-churning segments identified in Dashboard 2 (e.g., [ highest churn segment]).
 
 Encourage Repeat Purchases: Since the primary problem is retaining new, one-time buyers, implement a loyalty program or a "second purchase" discount code to improve retention and move customers from a frequency of 1 to 2.
 
